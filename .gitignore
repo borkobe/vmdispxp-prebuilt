@@ -1,0 +1,8 @@
+*.qcow2
+*.img
+*.iso
+*.log
+*.ser
+*.ppm
+*.o
+build/
